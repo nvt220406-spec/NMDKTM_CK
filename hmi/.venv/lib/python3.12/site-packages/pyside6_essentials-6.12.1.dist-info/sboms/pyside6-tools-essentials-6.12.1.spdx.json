@@ -1,0 +1,2327 @@
+{
+    "SPDXID": "SPDXRef-DOCUMENT",
+    "creationInfo": {
+        "created": "2026-11-27T09:18:01Z",
+        "creators": [
+            "Organization: QtGroup",
+            "Tool: Qt Build System"
+        ],
+        "comment": "This SPDX document was created from CMake 4.3.2, using the qt\nbuild system from https://code.qt.io/cgit/qt/qtbase.git/tree/cmake/QtPublicSbomHelpers.cmake"
+    },
+    "dataLicense": "CC0-1.0",
+    "hasExtractedLicensingInfos": [
+        {
+            "extractedText": "Licensees holding valid commercial Qt licenses may use this software in\naccordance with the the terms contained in a written agreement between\nyou and The Qt Company. Alternatively, the terms and conditions that were\naccepted by the licensee when buying and/or downloading the\nsoftware do apply.\n\nFor the latest licensing terms and conditions, see https://www.qt.io/terms-conditions.\nFor further information use the contact form at https://www.qt.io/contact-us.\n",
+            "licenseId": "LicenseRef-Qt-Commercial"
+        }
+    ],
+    "name": "pyside6-tools-essentials-6.12.1",
+    "spdxVersion": "SPDX-2.3",
+    "documentNamespace": "https://qt.io/spdxdocs/pyside6-tools-essentials-6.12.1-host-linux-x86_64-target-linux-x86_64-84f31875-af3a-59dc-8742-22ec2d7f60c9",
+    "packages": [
+        {
+            "SPDXID": "SPDXRef-Package-pyside6-tools-essentials-951b4ba94a5e",
+            "builtDate": "2026-11-27T09:18:01Z",
+            "comment": "Built by CMake 4.3.2 with Release configuration for Linux (x86_64)",
+            "copyrightText": "2026 QtGroup",
+            "downloadLocation": "git://code.qt.io/pyside/pyside-setup.git",
+            "externalRefs": [
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceLocator": "cpe:2.3:a:qt:qt_for_python:6.12.1:*:*:*:*:*:*:*",
+                    "referenceType": "cpe23Type"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:generic/QtGroup/pyside6-tools-essentials@6.12.1",
+                    "referenceType": "purl"
+                }
+            ],
+            "filesAnalyzed": false,
+            "homepage": "https://qt.io",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "name": "pyside6-tools-essentials",
+            "supplier": "Organization: QtGroup",
+            "versionInfo": "6.12.1"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-pyside6-tools-essentials-system-build-tool-CMake-951b4ba94a5e",
+            "comment": "\nCMake target name: pyside6-tools-essentialsSbomBuildToolCMake\n",
+            "copyrightText": "NOASSERTION",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "name": "CMake",
+            "primaryPackagePurpose": "OTHER",
+            "supplier": "Person: Anonymous",
+            "versionInfo": "4.3.2"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-pyside6-tools-essentials-system-build-tool-CMake-generator-Ninja-951b4ba94a5e",
+            "comment": "\nCMake target name: pyside6-tools-essentialsSbomBuildToolCMakeGenerator\n",
+            "copyrightText": "NOASSERTION",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "name": "CMake generator Ninja",
+            "primaryPackagePurpose": "OTHER",
+            "supplier": "Person: Anonymous",
+            "versionInfo": "1.12.1"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-pyside6-tools-essentials-system-build-tool-Compiler-GNU-951b4ba94a5e",
+            "comment": "\nCMake target name: pyside6-tools-essentialsSbomBuildToolCompiler\n",
+            "copyrightText": "NOASSERTION",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "name": "Compiler GNU",
+            "primaryPackagePurpose": "OTHER",
+            "summary": "The compiler as identified by CMake, running on 'Linux' (x86_64)",
+            "supplier": "Person: Anonymous",
+            "versionInfo": "11.5.0"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-pyside6-tools-essentials-system-build-tool-Linker-GNU-951b4ba94a5e",
+            "comment": "\nCMake target name: pyside6-tools-essentialsSbomBuildToolLinker\n",
+            "copyrightText": "NOASSERTION",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "name": "Linker GNU",
+            "primaryPackagePurpose": "OTHER",
+            "supplier": "Person: Anonymous",
+            "versionInfo": "2.35.2"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-pyside6-tools-essentials-system-build-tool-CPython-interpreter-951b4ba94a5e",
+            "comment": "\nCMake target name: pyside6-tools-essentialsSbomBuildToolPython\n",
+            "copyrightText": "NOASSERTION",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "PSF-2.0",
+            "name": "CPython interpreter",
+            "primaryPackagePurpose": "OTHER",
+            "supplier": "Person: Anonymous",
+            "versionInfo": "unknown"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "comment": "\nCMake target name: PySideToolsScripts\n",
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "downloadLocation": "git://code.qt.io/pyside/pyside-setup.git",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:pypi/pyside6-essentials?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideToolsScripts",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:github/pyside/pyside-setup?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideToolsScripts",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:git/code.qt.io/pyside/pyside-setup?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideToolsScripts",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:generic/qt_for_python/qt_for_python-PySideToolsScripts?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideToolsScripts",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceLocator": "cpe:2.3:a:qt:qt_for_python:6.12.1:*:*:*:*:*:*:*",
+                    "referenceType": "cpe23Type"
+                }
+            ],
+            "filesAnalyzed": true,
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseDeclared": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "name": "PySideToolsScripts",
+            "packageVerificationCode": {
+                "packageVerificationCodeValue": "6061214c93986c801cc7971bd2b9579b25d9c3ac"
+            },
+            "primaryPackagePurpose": "OTHER",
+            "supplier": "Organization: QtGroup",
+            "versionInfo": "6.12.1"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-951b4ba94a5e",
+            "comment": "\nCMake target name: PySideToolsQtEssentialsTools\n",
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": true,
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0",
+            "licenseDeclared": "LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0",
+            "name": "PySideToolsQtEssentialsTools",
+            "packageVerificationCode": {
+                "packageVerificationCodeValue": "dd36ad9117f613030adb0bc08c772245344a1493"
+            },
+            "primaryPackagePurpose": "OTHER",
+            "supplier": "Organization: QtGroup",
+            "versionInfo": "unknown"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "comment": "\nCMake target name: PySideDeployLibResources_deploy_lib\n",
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "downloadLocation": "git://code.qt.io/pyside/pyside-setup.git",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:pypi/pyside6-essentials?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideDeployLibResources_deploy_lib",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:github/pyside/pyside-setup?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideDeployLibResources_deploy_lib",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:git/code.qt.io/pyside/pyside-setup?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideDeployLibResources_deploy_lib",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:generic/qt_for_python/qt_for_python-PySideDeployLibResources_deploy_lib?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideDeployLibResources_deploy_lib",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceLocator": "cpe:2.3:a:qt:qt_for_python:6.12.1:*:*:*:*:*:*:*",
+                    "referenceType": "cpe23Type"
+                }
+            ],
+            "filesAnalyzed": true,
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseDeclared": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "name": "PySideDeployLibResources_deploy_lib",
+            "packageVerificationCode": {
+                "packageVerificationCodeValue": "63f5d57dfe2e5722f7d38b2c2b3880877f4ed91d"
+            },
+            "primaryPackagePurpose": "OTHER",
+            "supplier": "Organization: QtGroup",
+            "versionInfo": "6.12.1"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-951b4ba94a5e",
+            "comment": "\nCMake target name: PySideDeployLibResources_project_lib\n",
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "downloadLocation": "git://code.qt.io/pyside/pyside-setup.git",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:pypi/pyside6-essentials?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideDeployLibResources_project_lib",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:github/pyside/pyside-setup?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideDeployLibResources_project_lib",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:git/code.qt.io/pyside/pyside-setup?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideDeployLibResources_project_lib",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:generic/qt_for_python/qt_for_python-PySideDeployLibResources_project_lib?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideDeployLibResources_project_lib",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceLocator": "cpe:2.3:a:qt:qt_for_python:6.12.1:*:*:*:*:*:*:*",
+                    "referenceType": "cpe23Type"
+                }
+            ],
+            "filesAnalyzed": true,
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseDeclared": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "name": "PySideDeployLibResources_project_lib",
+            "packageVerificationCode": {
+                "packageVerificationCodeValue": "fb5a383612db3ddf4e3636856d96f7c69b598d1d"
+            },
+            "primaryPackagePurpose": "OTHER",
+            "supplier": "Organization: QtGroup",
+            "versionInfo": "6.12.1"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtPy2CppTestBaselines-951b4ba94a5e",
+            "comment": "\nCMake target name: PySideToolsQtPy2CppTestBaselines\n",
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "downloadLocation": "git://code.qt.io/pyside/pyside-setup.git",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:pypi/pyside6-essentials?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideToolsQtPy2CppTestBaselines",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:github/pyside/pyside-setup?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideToolsQtPy2CppTestBaselines",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:git/code.qt.io/pyside/pyside-setup?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideToolsQtPy2CppTestBaselines",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:generic/qt_for_python/qt_for_python-PySideToolsQtPy2CppTestBaselines?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=PySideToolsQtPy2CppTestBaselines",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceLocator": "cpe:2.3:a:qt:qt_for_python:6.12.1:*:*:*:*:*:*:*",
+                    "referenceType": "cpe23Type"
+                }
+            ],
+            "filesAnalyzed": true,
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0",
+            "licenseDeclared": "LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0",
+            "name": "PySideToolsQtPy2CppTestBaselines",
+            "packageVerificationCode": {
+                "packageVerificationCodeValue": "1f9c28f2ade0e7ff8895784525442cd6c4738c70"
+            },
+            "primaryPackagePurpose": "OTHER",
+            "supplier": "Organization: QtGroup",
+            "versionInfo": "6.12.1"
+        }
+    ],
+    "files": [
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsScripts-pyside-tool-py-a77cf1ceeee0-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "86c549cae525a80a4fc33816591594516b769daa"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/pyside_tool.py",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsScripts-metaobjectdump-py-3a4f380f2507-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "bb07e1c83df2cf77153607edb5e9e18bd517809a"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/metaobjectdump.py",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsScripts-project-py-2626adec83a7-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "2da6e1d91338ee4cfa06396dc674ffa2f5b08184"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/project.py",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsScripts-qml-py-e61c52f1036e-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "88ee219058eb0f8462137507f84027075e1a51c3"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/qml.py",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsScripts-qtpy2cpp-py-f1ceae8f365d-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "2e019a2928e6b4f6646f4a2f2e3ba88a82c29c34"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/qtpy2cpp.py",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsScripts-deploy-py-1988d4fed100-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "38978bd8249da8e9d00915dcb7613b87d563826c"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/deploy.py",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsScripts-android-deploy-py-c134a6b02f7c-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "3c80ee573be5c0fb0167c9095312cb4067b873ac"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/android_deploy.py",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsScripts-requirements-android-txt-5bda793af219-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "d5dbcb38aee63c67ed9cba6419a99c2763e7f315"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/requirements-android.txt",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsScripts-ios-deploy-py-4f6bb1037429-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "1cd5031a8f366d551279b6d4f06c00e4ef557cf2"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/ios_deploy.py",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsScripts-requirements-ios-txt-010a8effba9b-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "5955b87914e5ee6a0537ec3889e401280a735181"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/requirements-ios.txt",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsScripts-astdump-py-955318d6da48-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "7bc970d7a2d351f47552a99d931ef5f8aecc7173"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/qtpy2cpp_lib/astdump.py",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsScripts-formatter-py-7a98cde87b3a-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "71351295a0bb1e9db433d83a5ca2dc5662b69a24"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/qtpy2cpp_lib/formatter.py",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsScripts-nodedump-py-e77c8fb8c150-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "84d043e646e2a2f9108176bfaab4d3c24af54f16"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/qtpy2cpp_lib/nodedump.py",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsScripts-qt-py-7a74e704c924-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "d0c2438b4d2840adb64aa0b14812cfafb976dbda"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/qtpy2cpp_lib/qt.py",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsScripts-test-qtpy2cpp-py-50b744a59232-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "45dc915bf43f680f0d4f3bd21dfe02ee62758203"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/qtpy2cpp_lib/tests/test_qtpy2cpp.py",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsScripts-tokenizer-py-31bfb97fb48c-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "bd9f97b678d69208629f2d4e5b2b62a1baca947b"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/qtpy2cpp_lib/tokenizer.py",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsScripts-visitor-py-312468a70d09-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "cee2b49ede92205fb66c5f08345cef07f5e0b292"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/qtpy2cpp_lib/visitor.py",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsScripts-android-utilities-py-97eaf81cf20b-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "9e0954b0a7f1ad6742c94eb5c29dcdc48c584aea"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/deploy_lib/android/android_utilities.py",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsScripts-python-xcframework-py-78fd1cb96e41-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "c5279b0517f3a75b8f7231a432449cfefe4d9b7b"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/deploy_lib/ios/python_xcframework.py",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-uic-fbc942f5e6e5-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "c6e29e31429f43a4d2c17eebdd8fb1a0ec27d00d"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/uic",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-rcc-48b30e87e4e2-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "6a8d34a982a15713f07687ac8e993bf6ba3946e8"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/rcc",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-qmltyperegistrar-94226c25513a-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "e5720657332cd651b94463faf2ebfed800d2385e"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/qmltyperegistrar",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-qmlimportscanner-71b1a4eca274-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "af77ee6a5cece921e19640b4de485f77ec7a1b79"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/qmlimportscanner",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-qmlcachegen-2c6c68903012-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "b4c8135173dce30c338aee92196e15bc0df1a005"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/qmlcachegen",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-lrelease-9a7cf7a4a96c-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "0123152843300b55c155e8bcae2ecc7aafc36e07"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/lrelease",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-lupdate-42f8a0085b0b-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "7314918d97e60f0f2dddc3ebeaa053690c21885f"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/lupdate",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-qmllint-2bd04bce4dbe-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "959f7f756dd733d4efac7abbe2d5b453cf1bb53e"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/qmllint",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-qmlformat-dbbfd79c3058-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "4d5e7776e3bddb7961231851a838b1b116100555"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/qmlformat",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-qmlls-3bda5492b535-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "4669f70843510099cf3098005169452544d98549"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/qmlls",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-svgtoqml-d5ecc68fdf0e-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "fbd43a7625c4f99c6aac4f9384fab27e1833fe8a"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/svgtoqml",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-assistant-462e81c19d1e-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "12e081b73b79bebf5a14979194f81228df91fe8e"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/assistant",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-designer-772385b2909d-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "82e18f8c20f56368924eb7abea7a71058ea05772"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/designer",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-linguist-e04c38264931-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "fc29545eebb3bd1a897253595b1cea1e6c37f0b0"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/linguist",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-init-py-2a557b27f7c9-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "e70fe8f913a41fc22f9f9222023048e78febbed9"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/deploy_lib/__init__.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-init-py-55ef69fcec91-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "b42d91d79dda5bd15c155a08a87ae24909fdfc1d"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/deploy_lib/android/__init__.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-android-config-py-768b30764f3b-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "f15e49423da239e0a3ea3c44ebe728901a7cc6a6"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/deploy_lib/android/android_config.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-android-helper-py-ba83cf04fa43-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "2ffcc81c52ccba352cd4a8a8ec8cead4f551a79d"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/deploy_lib/android/android_helper.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-buildozer-py-d38570ac56ea-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "1ecb1e3e72b4d3e2e54fe3fedfff0775433d8d21"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/deploy_lib/android/buildozer.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-init-tmpl-py-8f2001ed01ce-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "2377eec7e0e0b1a9311d36b5fdd56edb4d18016f"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/deploy_lib/android/recipes/PySide6/__init__.tmpl.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-init-tmpl-py-7b82e6965b28-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "5ed103cad5239aa79710f1031ddbcf17f1158fa1"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/deploy_lib/android/recipes/shiboken6/__init__.tmpl.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-commands-py-ccaa617c5e98-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "b584ac6c7aac6d27f450c8438a4ee379af2898f9"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/deploy_lib/commands.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-config-py-0ee65c87d2ca-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "560f9e761ef2a1d466d4966aa493cb0db45fc1f3"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/deploy_lib/config.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-default-spec-74b047527348-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "ec16c49a38459d0f1a2fd6701d8f5ea19721828e"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/deploy_lib/default.spec",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-dependency-util-py-930a4aad5590-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "0cdb03f8f8b90b5a704aaa5a522ba7bb1caa48ca"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/deploy_lib/dependency_util.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-deploy-util-py-781b987bc28a-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "598274e8048fc9a6db0e61fa1a45ef81767b3997"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/deploy_lib/deploy_util.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-init-py-9d685a3d7fe4-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "54ee90a424cb47f5b0a9982cd23ae136d90fc8da"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/deploy_lib/ios/__init__.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-info-plist-py-3cb9deca9984-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "ed808d4f4d1d4b8ca7579299a2e94c0199fb3934"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/deploy_lib/ios/info_plist.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-ios-config-py-9271571a6697-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "752eadff41b27309745c001e8c132d4fc1ffe9b4"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/deploy_lib/ios/ios_config.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-ios-dependency-py-80bebb636c93-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "35cb1e8f673212bd22f4b50741c6e78ece8ce469"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/deploy_lib/ios/ios_dependency.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-ios-helper-py-312b8af6ac60-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "b0965302a516775334f04950935528d6b6d7a89d"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/deploy_lib/ios/ios_helper.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-main-mm-py-d7f67bf48d5b-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "f288eaa8841ef292200f982eb0c15f4da96992ed"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/deploy_lib/ios/main_mm.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-pbxproj-py-cdb7e07d4a1c-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "ea8da4500715eba9e33df81306e4a87a1b470746"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/deploy_lib/ios/pbxproj.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-nuitka-helper-py-212ece38bf5b-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "f05b8a2b1629d8049b8fe1b758abad69c51bd630"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/deploy_lib/nuitka_helper.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-pyproject-toml-deploy-py-fe040cbad64a-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "47d6683188842f10341ec092d29615d9d3b5972f"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/deploy_lib/pyproject_toml_deploy.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-pyside-icon-icns-06c04043c027-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "af7015535a3c8e01759bd1d44c78d799ed8be6ae"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/deploy_lib/pyside_icon.icns",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-pyside-icon-ico-d9b0df03585d-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "b2428d7e7b6753fb241ee1c91c294235b4c08bb2"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/deploy_lib/pyside_icon.ico",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-pyside-icon-jpg-05db0498ff18-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "a90591a592ca666f9b6d1434c8adf39cab066a60"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/deploy_lib/pyside_icon.jpg",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-python-helper-py-b3b8573fb10a-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "0f232852a7d3ccad58a98043c44cb5352fd7c4bb"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/deploy_lib/python_helper.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-init-py-616b7084ff40-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "7fb301f5f5142371e8e96dcada0d587b3af98a89"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/project_lib/__init__.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-commands-py-a58d7edcaaae-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "d05614af2b4ebb9492a48ef45b7c5e886fe794dc"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/project_lib/commands.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-design-studio-project-py-de3e8730e14b-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "5d20297334652bbf9cd2bbd6f084de63fcc04608"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/project_lib/design_studio_project.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-newproject-py-e206841660ca-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "8219dfc79295c2e7ea8653f9571263b0cd75a282"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/project_lib/newproject.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-project-data-py-953e4c0ea3c2-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "d2ec84d89b7e4789cc69e807e11c3005924cfefc"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/project_lib/project_data.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-pyproject-json-py-f9305a491a5c-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "96fcfe14d49eda16947dd1d041f20ad0fe30badc"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/project_lib/pyproject_json.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-pyproject-parse-result-py-4c205212ed3c-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "93b193d2851a1285f8c210435d57ceffcd1f8266"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/project_lib/pyproject_parse_result.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-pyproject-toml-py-f2f2ff5b6d46-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "22031ad7f02b91625454acc9647841489b538f15"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/project_lib/pyproject_toml.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-qrc-py-aecf79314512-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "f175634ebd8082604ef279ebe9848aa3d124c7e7"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/project_lib/qrc.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-utils-py-7b5c3262517a-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "f35393206819dadaa73a51aae0939a5a0ebf06c6"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/project_lib/utils.py",
+            "fileTypes": [
+                "OTHER"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsQtPy2CppTestBaselines-basic-test-cpp-018234fdeda4-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "7d1d7ab95dbd65075e8ff240dc674aa8cacef3dc"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/qtpy2cpp_lib/tests/baseline/basic_test.cpp",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-PySideToolsQtPy2CppTestBaselines-basic-test-py-8b9af9df6821-951b4ba94a5e",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "8adba54aec70abd91d672289af075e88fd7270b1"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./bin/qtpy2cpp_lib/tests/baseline/basic_test.py",
+            "fileTypes": [
+                "SOURCE"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        }
+    ],
+    "relationships": [
+        {
+            "spdxElementId": "SPDXRef-DOCUMENT",
+            "relatedSpdxElement": "SPDXRef-Package-pyside6-tools-essentials-951b4ba94a5e",
+            "relationshipType": "DESCRIBES"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-system-build-tool-CMake-951b4ba94a5e",
+            "comment": "SPDXRef-Package-pyside6-tools-essentials-951b4ba94a5e is built using CMake version 4.3.2",
+            "relatedSpdxElement": "SPDXRef-Package-pyside6-tools-essentials-951b4ba94a5e",
+            "relationshipType": "BUILD_DEPENDENCY_OF"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-system-build-tool-CMake-generator-Ninja-951b4ba94a5e",
+            "comment": "SPDXRef-Package-pyside6-tools-essentials-951b4ba94a5e is built using generator CMAKE_GENERATOR: 'Ninja' and CMAKE_MAKE_PROGRAM: 'ninja' version '1.12.1'",
+            "relatedSpdxElement": "SPDXRef-Package-pyside6-tools-essentials-951b4ba94a5e",
+            "relationshipType": "BUILD_DEPENDENCY_OF"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-system-build-tool-Compiler-GNU-951b4ba94a5e",
+            "comment": "SPDXRef-Package-pyside6-tools-essentials-951b4ba94a5e is built by compiler: 'GNU' version: '11.5.0' frontend variant: 'GNU'",
+            "relatedSpdxElement": "SPDXRef-Package-pyside6-tools-essentials-951b4ba94a5e",
+            "relationshipType": "BUILD_DEPENDENCY_OF"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-system-build-tool-Linker-GNU-951b4ba94a5e",
+            "comment": "SPDXRef-Package-pyside6-tools-essentials-951b4ba94a5e is built by linker 'GNU' version '2.35.2' frontend variant: 'GNU'",
+            "relatedSpdxElement": "SPDXRef-Package-pyside6-tools-essentials-951b4ba94a5e",
+            "relationshipType": "BUILD_DEPENDENCY_OF"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-system-build-tool-CPython-interpreter-951b4ba94a5e",
+            "comment": "SPDXRef-Package-pyside6-tools-essentials-951b4ba94a5e is built using Python interpreter: 'CPython'",
+            "relatedSpdxElement": "SPDXRef-Package-pyside6-tools-essentials-951b4ba94a5e",
+            "relationshipType": "BUILD_DEPENDENCY_OF"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-pyside-tool-py-a77cf1ceeee0-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-pyside-tool-py-a77cf1ceeee0-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-metaobjectdump-py-3a4f380f2507-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-metaobjectdump-py-3a4f380f2507-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-project-py-2626adec83a7-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-project-py-2626adec83a7-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-qml-py-e61c52f1036e-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-qml-py-e61c52f1036e-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-qtpy2cpp-py-f1ceae8f365d-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-qtpy2cpp-py-f1ceae8f365d-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-deploy-py-1988d4fed100-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-deploy-py-1988d4fed100-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-android-deploy-py-c134a6b02f7c-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-android-deploy-py-c134a6b02f7c-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-requirements-android-txt-5bda793af219-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-requirements-android-txt-5bda793af219-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-ios-deploy-py-4f6bb1037429-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-ios-deploy-py-4f6bb1037429-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-requirements-ios-txt-010a8effba9b-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-requirements-ios-txt-010a8effba9b-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-astdump-py-955318d6da48-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-astdump-py-955318d6da48-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-formatter-py-7a98cde87b3a-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-formatter-py-7a98cde87b3a-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-nodedump-py-e77c8fb8c150-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-nodedump-py-e77c8fb8c150-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-qt-py-7a74e704c924-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-qt-py-7a74e704c924-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-test-qtpy2cpp-py-50b744a59232-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-test-qtpy2cpp-py-50b744a59232-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-tokenizer-py-31bfb97fb48c-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-tokenizer-py-31bfb97fb48c-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-visitor-py-312468a70d09-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-visitor-py-312468a70d09-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-android-utilities-py-97eaf81cf20b-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-android-utilities-py-97eaf81cf20b-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-python-xcframework-py-78fd1cb96e41-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsScripts-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsScripts-python-xcframework-py-78fd1cb96e41-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-uic-fbc942f5e6e5-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-uic-fbc942f5e6e5-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-rcc-48b30e87e4e2-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-rcc-48b30e87e4e2-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-qmltyperegistrar-94226c25513a-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-qmltyperegistrar-94226c25513a-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-qmlimportscanner-71b1a4eca274-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-qmlimportscanner-71b1a4eca274-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-qmlcachegen-2c6c68903012-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-qmlcachegen-2c6c68903012-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-lrelease-9a7cf7a4a96c-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-lrelease-9a7cf7a4a96c-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-lupdate-42f8a0085b0b-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-lupdate-42f8a0085b0b-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-qmllint-2bd04bce4dbe-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-qmllint-2bd04bce4dbe-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-qmlformat-dbbfd79c3058-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-qmlformat-dbbfd79c3058-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-qmlls-3bda5492b535-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-qmlls-3bda5492b535-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-svgtoqml-d5ecc68fdf0e-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-svgtoqml-d5ecc68fdf0e-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-assistant-462e81c19d1e-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-assistant-462e81c19d1e-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-designer-772385b2909d-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-designer-772385b2909d-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-linguist-e04c38264931-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtEssentialsTools-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtEssentialsTools-linguist-e04c38264931-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-init-py-2a557b27f7c9-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-init-py-2a557b27f7c9-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-init-py-55ef69fcec91-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-init-py-55ef69fcec91-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-android-config-py-768b30764f3b-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-android-config-py-768b30764f3b-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-android-helper-py-ba83cf04fa43-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-android-helper-py-ba83cf04fa43-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-buildozer-py-d38570ac56ea-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-buildozer-py-d38570ac56ea-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-init-tmpl-py-8f2001ed01ce-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-init-tmpl-py-8f2001ed01ce-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-init-tmpl-py-7b82e6965b28-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-init-tmpl-py-7b82e6965b28-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-commands-py-ccaa617c5e98-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-commands-py-ccaa617c5e98-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-config-py-0ee65c87d2ca-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-config-py-0ee65c87d2ca-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-default-spec-74b047527348-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-default-spec-74b047527348-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-dependency-util-py-930a4aad5590-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-dependency-util-py-930a4aad5590-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-deploy-util-py-781b987bc28a-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-deploy-util-py-781b987bc28a-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-init-py-9d685a3d7fe4-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-init-py-9d685a3d7fe4-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-info-plist-py-3cb9deca9984-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-info-plist-py-3cb9deca9984-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-ios-config-py-9271571a6697-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-ios-config-py-9271571a6697-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-ios-dependency-py-80bebb636c93-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-ios-dependency-py-80bebb636c93-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-ios-helper-py-312b8af6ac60-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-ios-helper-py-312b8af6ac60-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-main-mm-py-d7f67bf48d5b-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-main-mm-py-d7f67bf48d5b-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-pbxproj-py-cdb7e07d4a1c-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-pbxproj-py-cdb7e07d4a1c-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-nuitka-helper-py-212ece38bf5b-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-nuitka-helper-py-212ece38bf5b-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-pyproject-toml-deploy-py-fe040cbad64a-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-pyproject-toml-deploy-py-fe040cbad64a-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-pyside-icon-icns-06c04043c027-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-pyside-icon-icns-06c04043c027-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-pyside-icon-ico-d9b0df03585d-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-pyside-icon-ico-d9b0df03585d-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-pyside-icon-jpg-05db0498ff18-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-pyside-icon-jpg-05db0498ff18-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-python-helper-py-b3b8573fb10a-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-deploy-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-deploy-lib-python-helper-py-b3b8573fb10a-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-init-py-616b7084ff40-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-init-py-616b7084ff40-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-commands-py-a58d7edcaaae-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-commands-py-a58d7edcaaae-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-design-studio-project-py-de3e8730e14b-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-design-studio-project-py-de3e8730e14b-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-newproject-py-e206841660ca-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-newproject-py-e206841660ca-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-project-data-py-953e4c0ea3c2-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-project-data-py-953e4c0ea3c2-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-pyproject-json-py-f9305a491a5c-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-pyproject-json-py-f9305a491a5c-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-pyproject-parse-result-py-4c205212ed3c-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-pyproject-parse-result-py-4c205212ed3c-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-pyproject-toml-py-f2f2ff5b6d46-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-pyproject-toml-py-f2f2ff5b6d46-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-qrc-py-aecf79314512-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-qrc-py-aecf79314512-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-utils-py-7b5c3262517a-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-resource-PySideDeployLibResources-project-lib-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-resource-PySideDeployLibResources-project-lib-utils-py-7b5c3262517a-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtPy2CppTestBaselines-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtPy2CppTestBaselines-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtPy2CppTestBaselines-basic-test-cpp-018234fdeda4-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtPy2CppTestBaselines-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtPy2CppTestBaselines-basic-test-cpp-018234fdeda4-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtPy2CppTestBaselines-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtPy2CppTestBaselines-basic-test-py-8b9af9df6821-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-pyside6-tools-essentials-PySideToolsQtPy2CppTestBaselines-951b4ba94a5e",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-PySideToolsQtPy2CppTestBaselines-basic-test-py-8b9af9df6821-951b4ba94a5e",
+            "relationshipType": "CONTAINS"
+        }
+    ]
+}

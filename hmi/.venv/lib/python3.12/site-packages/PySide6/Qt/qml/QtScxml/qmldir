@@ -1,0 +1,9 @@
+module QtScxml
+export 6.12
+linktarget Qt6::declarative_scxml
+optional plugin declarative_scxmlplugin
+classname QScxmlStateMachinePlugin
+typeinfo plugins.qmltypes
+depends QtQml auto
+prefer :/qt-project.org/imports/QtScxml/
+

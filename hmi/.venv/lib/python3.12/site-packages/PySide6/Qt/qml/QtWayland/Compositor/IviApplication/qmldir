@@ -1,0 +1,8 @@
+module QtWayland.Compositor.IviApplication
+export 6.12 1
+linktarget Qt6::WaylandCompositorIviapplicationplugin
+optional plugin waylandcompositoriviapplicationplugin
+classname QtWayland_Compositor_IviApplicationPlugin
+typeinfo plugins.qmltypes
+prefer :/qt-project.org/imports/QtWayland/Compositor/IviApplication/
+

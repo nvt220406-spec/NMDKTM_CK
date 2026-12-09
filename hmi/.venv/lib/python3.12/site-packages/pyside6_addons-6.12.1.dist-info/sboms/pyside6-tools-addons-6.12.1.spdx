@@ -1,0 +1,166 @@
+SPDXVersion: SPDX-2.3
+DataLicense: CC0-1.0
+SPDXID: SPDXRef-DOCUMENT
+DocumentName: pyside6-tools-addons-6.12.1
+DocumentNamespace: https://qt.io/spdxdocs/pyside6-tools-addons-6.12.1-host-linux-x86_64-target-linux-x86_64-84f31875-af3a-59dc-8742-22ec2d7f60c9
+Creator: Organization: QtGroup
+Creator: Tool: Qt Build System
+CreatorComment: <text>This SPDX document was created from CMake 4.3.2, using the qt
+build system from https://code.qt.io/cgit/qt/qtbase.git/tree/cmake/QtPublicSbomHelpers.cmake</text>
+Created: 2026-11-27T09:18:02Z
+
+PackageName: pyside6-tools-addons
+SPDXID: SPDXRef-Package-pyside6-tools-addons-72a1fd21b922
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qt_for_python:6.12.1:*:*:*:*:*:*:*
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/QtGroup/pyside6-tools-addons@6.12.1
+PackageVersion: 6.12.1
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/QtGroup/pyside6-tools-addons@6.12.1
+PackageSupplier: Organization: QtGroup
+PackageDownloadLocation: git://code.qt.io/pyside/pyside-setup.git
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: 2026 QtGroup
+PackageHomePage: https://qt.io
+PackageComment: <text>Built by CMake 4.3.2 with Release configuration for Linux (x86_64)</text>
+FilesAnalyzed: false
+BuiltDate: 2026-11-27T09:18:02Z
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-Package-pyside6-tools-addons-72a1fd21b922
+Relationship: SPDXRef-Package-pyside6-tools-addons-system-build-tool-CMake-72a1fd21b922 BUILD_DEPENDENCY_OF SPDXRef-Package-pyside6-tools-addons-72a1fd21b922
+RelationshipComment: <text>SPDXRef-Package-pyside6-tools-addons-72a1fd21b922 is built using CMake version 4.3.2</text>
+Relationship: SPDXRef-Package-pyside6-tools-addons-system-build-tool-CMake-generator-Ninja-72a1fd21b922 BUILD_DEPENDENCY_OF SPDXRef-Package-pyside6-tools-addons-72a1fd21b922
+RelationshipComment: <text>SPDXRef-Package-pyside6-tools-addons-72a1fd21b922 is built using generator CMAKE_GENERATOR: 'Ninja' and CMAKE_MAKE_PROGRAM: 'ninja' version '1.12.1'</text>
+Relationship: SPDXRef-Package-pyside6-tools-addons-system-build-tool-Compiler-GNU-72a1fd21b922 BUILD_DEPENDENCY_OF SPDXRef-Package-pyside6-tools-addons-72a1fd21b922
+RelationshipComment: <text>SPDXRef-Package-pyside6-tools-addons-72a1fd21b922 is built by compiler: 'GNU' version: '11.5.0' frontend variant: 'GNU'</text>
+Relationship: SPDXRef-Package-pyside6-tools-addons-system-build-tool-Linker-GNU-72a1fd21b922 BUILD_DEPENDENCY_OF SPDXRef-Package-pyside6-tools-addons-72a1fd21b922
+RelationshipComment: <text>SPDXRef-Package-pyside6-tools-addons-72a1fd21b922 is built by linker 'GNU' version '2.35.2' frontend variant: 'GNU'</text>
+
+PackageName: CMake
+SPDXID: SPDXRef-Package-pyside6-tools-addons-system-build-tool-CMake-72a1fd21b922
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 4.3.2
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: pyside6-tools-addonsSbomBuildToolCMake
+</text>
+FilesAnalyzed: false
+
+
+PackageName: CMake generator Ninja
+SPDXID: SPDXRef-Package-pyside6-tools-addons-system-build-tool-CMake-generator-Ninja-72a1fd21b922
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 1.12.1
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: pyside6-tools-addonsSbomBuildToolCMakeGenerator
+</text>
+FilesAnalyzed: false
+
+
+PackageName: Compiler GNU
+SPDXID: SPDXRef-Package-pyside6-tools-addons-system-build-tool-Compiler-GNU-72a1fd21b922
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 11.5.0
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PackageSummary: <text>The compiler as identified by CMake, running on 'Linux' (x86_64)</text>
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: pyside6-tools-addonsSbomBuildToolCompiler
+</text>
+FilesAnalyzed: false
+
+
+PackageName: Linker GNU
+SPDXID: SPDXRef-Package-pyside6-tools-addons-system-build-tool-Linker-GNU-72a1fd21b922
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 2.35.2
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: pyside6-tools-addonsSbomBuildToolLinker
+</text>
+FilesAnalyzed: false
+
+
+PackageName: CPython interpreter
+SPDXID: SPDXRef-Package-pyside6-tools-addons-system-build-tool-CPython-interpreter-72a1fd21b922
+PackageDownloadLocation: NOASSERTION
+PackageVersion: unknown
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: PSF-2.0
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: pyside6-tools-addonsSbomBuildToolPython
+</text>
+FilesAnalyzed: false
+Relationship: SPDXRef-Package-pyside6-tools-addons-system-build-tool-CPython-interpreter-72a1fd21b922 BUILD_DEPENDENCY_OF SPDXRef-Package-pyside6-tools-addons-72a1fd21b922
+RelationshipComment: <text>SPDXRef-Package-pyside6-tools-addons-72a1fd21b922 is built using Python interpreter: 'CPython'</text>
+
+PackageName: PySideToolsQtAddonsTools
+SPDXID: SPDXRef-Package-pyside6-tools-addons-PySideToolsQtAddonsTools-72a1fd21b922
+PackageDownloadLocation: NOASSERTION
+PackageVersion: unknown
+PackageSupplier: Organization: QtGroup
+PackageLicenseConcluded: LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0
+PackageLicenseDeclared: LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0
+PackageCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: PySideToolsQtAddonsTools
+</text>
+PackageVerificationCode: 855b9c608d10c7d715e79810a5b4268f069a70b0
+FilesAnalyzed: true
+Relationship: SPDXRef-Package-pyside6-tools-addons-72a1fd21b922 CONTAINS SPDXRef-Package-pyside6-tools-addons-PySideToolsQtAddonsTools-72a1fd21b922
+
+FileName: ./bin/qsb
+SPDXID: SPDXRef-PackagedFile-PySideToolsQtAddonsTools-qsb-abae8a3540d9-72a1fd21b922
+FileType: BINARY
+FileChecksum: SHA1: 90f4b2de4cdfb315ac96d99545d0cf6657bc01ab
+LicenseConcluded: LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-addons-PySideToolsQtAddonsTools-72a1fd21b922 CONTAINS SPDXRef-PackagedFile-PySideToolsQtAddonsTools-qsb-abae8a3540d9-72a1fd21b922
+
+FileName: ./bin/balsam
+SPDXID: SPDXRef-PackagedFile-PySideToolsQtAddonsTools-balsam-22712999f8c9-72a1fd21b922
+FileType: BINARY
+FileChecksum: SHA1: e38fb06d15aeda24f7ed8fd69282180e7c413bcb
+LicenseConcluded: LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-addons-PySideToolsQtAddonsTools-72a1fd21b922 CONTAINS SPDXRef-PackagedFile-PySideToolsQtAddonsTools-balsam-22712999f8c9-72a1fd21b922
+
+FileName: ./bin/balsamui
+SPDXID: SPDXRef-PackagedFile-PySideToolsQtAddonsTools-balsamui-8fadbd8ed486-72a1fd21b922
+FileType: BINARY
+FileChecksum: SHA1: b8565076effa0362ea274d06dec63bd6070320a2
+LicenseConcluded: LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-pyside6-tools-addons-PySideToolsQtAddonsTools-72a1fd21b922 CONTAINS SPDXRef-PackagedFile-PySideToolsQtAddonsTools-balsamui-8fadbd8ed486-72a1fd21b922
+
+LicenseID: LicenseRef-Qt-Commercial
+ExtractedText: <text>Licensees holding valid commercial Qt licenses may use this software in
+accordance with the the terms contained in a written agreement between
+you and The Qt Company. Alternatively, the terms and conditions that were
+accepted by the licensee when buying and/or downloading the
+software do apply.
+
+For the latest licensing terms and conditions, see https://www.qt.io/terms-conditions.
+For further information use the contact form at https://www.qt.io/contact-us.
+</text>

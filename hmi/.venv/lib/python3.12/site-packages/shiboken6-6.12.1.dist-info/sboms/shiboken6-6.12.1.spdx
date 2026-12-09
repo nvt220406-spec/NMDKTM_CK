@@ -1,0 +1,934 @@
+SPDXVersion: SPDX-2.3
+DataLicense: CC0-1.0
+SPDXID: SPDXRef-DOCUMENT
+DocumentName: shiboken6-6.12.1
+DocumentNamespace: https://qt.io/spdxdocs/shiboken6-6.12.1-host-linux-x86_64-target-linux-x86_64-84f31875-af3a-59dc-8742-22ec2d7f60c9
+Creator: Organization: QtGroup
+Creator: Tool: Qt Build System
+CreatorComment: <text>This SPDX document was created from CMake 4.3.2, using the qt
+build system from https://code.qt.io/cgit/qt/qtbase.git/tree/cmake/QtPublicSbomHelpers.cmake</text>
+Created: 2026-11-27T09:16:40Z
+
+PackageName: shiboken6
+SPDXID: SPDXRef-Package-shiboken6-b0e6fc12ab18
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qt_for_python:6.12.1:*:*:*:*:*:*:*
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/QtGroup/shiboken6@6.12.1
+PackageVersion: 6.12.1
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/QtGroup/shiboken6@6.12.1
+PackageSupplier: Organization: QtGroup
+PackageDownloadLocation: git://code.qt.io/pyside/pyside-setup.git
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: 2026 QtGroup
+PackageHomePage: https://qt.io
+PackageComment: <text>Built by CMake 4.3.2 with Release configuration for Linux (x86_64)</text>
+FilesAnalyzed: false
+BuiltDate: 2026-11-27T09:16:40Z
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-Package-shiboken6-b0e6fc12ab18
+Relationship: SPDXRef-Package-shiboken6-system-build-tool-CMake-b0e6fc12ab18 BUILD_DEPENDENCY_OF SPDXRef-Package-shiboken6-b0e6fc12ab18
+RelationshipComment: <text>SPDXRef-Package-shiboken6-b0e6fc12ab18 is built using CMake version 4.3.2</text>
+Relationship: SPDXRef-Package-shiboken6-system-build-tool-CMake-generator-Ninja-b0e6fc12ab18 BUILD_DEPENDENCY_OF SPDXRef-Package-shiboken6-b0e6fc12ab18
+RelationshipComment: <text>SPDXRef-Package-shiboken6-b0e6fc12ab18 is built using generator CMAKE_GENERATOR: 'Ninja' and CMAKE_MAKE_PROGRAM: 'ninja' version '1.12.1'</text>
+Relationship: SPDXRef-Package-shiboken6-system-build-tool-Compiler-GNU-b0e6fc12ab18 BUILD_DEPENDENCY_OF SPDXRef-Package-shiboken6-b0e6fc12ab18
+RelationshipComment: <text>SPDXRef-Package-shiboken6-b0e6fc12ab18 is built by compiler: 'GNU' version: '11.5.0' frontend variant: 'GNU'</text>
+Relationship: SPDXRef-Package-shiboken6-system-build-tool-Linker-GNU-b0e6fc12ab18 BUILD_DEPENDENCY_OF SPDXRef-Package-shiboken6-b0e6fc12ab18
+RelationshipComment: <text>SPDXRef-Package-shiboken6-b0e6fc12ab18 is built by linker 'GNU' version '2.35.2' frontend variant: 'GNU'</text>
+
+PackageName: CPython
+SPDXID: SPDXRef-Package-shiboken6-system-3rdparty-CPython-b0e6fc12ab18
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 3.14.3
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: PSF-2.0
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: LIBRARY
+PackageComment: <text>
+Python used at build time. The limited API (abi3) binaries can run with a different Python version.
+CMake target name: shiboken6SbomPythonRuntime
+</text>
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:python:python:3.14.3:*:*:*:*:*:*:*
+FilesAnalyzed: false
+
+
+PackageName: libshiboken
+SPDXID: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18
+PackageDownloadLocation: git://code.qt.io/pyside/pyside-setup.git#libshiboken
+PackageVersion: 6.12.1
+PackageSupplier: Organization: QtGroup
+PackageLicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+PackageLicenseDeclared: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+ExternalRef: PACKAGE-MANAGER purl pkg:pypi/shiboken6?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=libshiboken#libshiboken
+ExternalRef: PACKAGE-MANAGER purl pkg:github/pyside/pyside-setup?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=libshiboken#libshiboken
+ExternalRef: PACKAGE-MANAGER purl pkg:git/code.qt.io/pyside/pyside-setup?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=libshiboken#libshiboken
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/qt_for_python/qt_for_python-libshiboken?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=libshiboken#libshiboken
+PackageCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+PrimaryPackagePurpose: LIBRARY
+PackageComment: <text>
+CMake target name: libshiboken
+</text>
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qt_for_python:6.12.1:*:*:*:*:*:*:*
+PackageVerificationCode: 96d6c4109fc3e7c2a498e964fb3a7248e49ff1cd
+FilesAnalyzed: true
+Relationship: SPDXRef-Package-shiboken6-b0e6fc12ab18 CONTAINS SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 DEPENDS_ON SPDXRef-Package-shiboken6-system-3rdparty-CPython-b0e6fc12ab18
+
+FileName: ./lib/libshiboken6.abi3.so.6.12
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18
+FileType: BINARY
+FileChecksum: SHA1: 78df7636939f95e2c40c18688a89f8aed5091b88
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/autodecref.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/basewrapper.cpp
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/basewrapper.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/basewrapper_p.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/basewrapper_info.cpp
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/bindingmanager.cpp
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/bindingmanager.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/bufferprocs_py37.cpp
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/bufferprocs_py37.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/debugfreehook.cpp
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/debugfreehook.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/gilstate.cpp
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/gilstate.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/helper.cpp
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/helper.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/pep384ext.cpp
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/pep384ext.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/pep384impl.cpp
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/pep384impl.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/pep384impl_p.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/pyobjectholder.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkarrayconverter.cpp
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkarrayconverter.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkarrayconverter_p.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkarrayspan_p.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkbindingutils.cpp
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkbindingutils.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkcontainer.cpp
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkcontainer.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkconverter.cpp
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkconverter.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkconverter_p.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkcppstring.cpp
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkcppstring.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkcpptonumpy.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkdestructorentry.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkenum.cpp
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkenum.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkenum_p.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkerrors.cpp
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkerrors.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkfeature_base.cpp
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkfeature_base.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkmodule.cpp
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkmodule.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkmodule_p.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbknumpy.cpp
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbknumpycheck.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbknumpyview.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkpep.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkpepbuffer.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkpython.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbksmartpointer.cpp
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbksmartpointer.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkstaticstrings.cpp
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkstaticstrings.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkstaticstrings_p.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkstring.cpp
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkstring.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbktypefactory.cpp
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbktypefactory.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/sbkwindows.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/shiboken.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/shibokenbuffer.cpp
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/shibokenbuffer.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/shibokenmacros.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/shibokenclasshelpermacros.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/threadstatesaver.cpp
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/threadstatesaver.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/voidptr.cpp
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/voidptr.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/embed/signature_bootstrap_inc.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/embed/signature_inc.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/signature/signature.cpp
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/signature.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/signature_p.h
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/signature/signature_globals.cpp
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/signature/signature_extend.cpp
+Relationship: SPDXRef-PackagedFile-library-libshiboken-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/shiboken6/libshiboken/signature/signature_helper.cpp
+
+FileName: ./include/shiboken6/autodecref.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-autodecref-h-d79c6813e016-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: f5531622b1c1e1341734e15e12df28ee0d3aab22
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-autodecref-h-d79c6813e016-b0e6fc12ab18
+
+FileName: ./include/shiboken6/basewrapper.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-basewrapper-h-a42e3021ea21-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: c0cb47363f14741d6e111797176a215b9c1fdeab
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-basewrapper-h-a42e3021ea21-b0e6fc12ab18
+
+FileName: ./include/shiboken6/basewrapper_p.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-basewrapper-p-h-0e41e041a88a-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: 4b1f45552195341718da4a0d2312582504d348b7
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-basewrapper-p-h-0e41e041a88a-b0e6fc12ab18
+
+FileName: ./include/shiboken6/bindingmanager.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-bindingmanager-h-ffdfbd788ac7-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: 36fbb6dad5235e4f0e3a56ade5a645e5603df7f5
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-bindingmanager-h-ffdfbd788ac7-b0e6fc12ab18
+
+FileName: ./include/shiboken6/gilstate.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-gilstate-h-b3a0992a4d3a-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: 609ad48e5c4a27fefbb27627e32cd683c3f4e532
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-gilstate-h-b3a0992a4d3a-b0e6fc12ab18
+
+FileName: ./include/shiboken6/helper.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-helper-h-68919bfb3cbe-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: b0c46af0d6d0310ce27a3aa5dd4a4203f87eea70
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-helper-h-68919bfb3cbe-b0e6fc12ab18
+
+FileName: ./include/shiboken6/pyobjectholder.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-pyobjectholder-h-7ad900b181be-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: 1812d07f94ff1326eda8de8251aca502e6830f3b
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-pyobjectholder-h-7ad900b181be-b0e6fc12ab18
+
+FileName: ./include/shiboken6/sbkarrayconverter.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-sbkarrayconverter-h-55ae54c4717f-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: c7fa8dd10861e22b8285321606452d0084b085f5
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-sbkarrayconverter-h-55ae54c4717f-b0e6fc12ab18
+
+FileName: ./include/shiboken6/sbkarrayspan_p.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-sbkarrayspan-p-h-e03cd7745133-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: 343322a11e299cd467e92559faa480b27f07e788
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-sbkarrayspan-p-h-e03cd7745133-b0e6fc12ab18
+
+FileName: ./include/shiboken6/sbkbindingutils.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-sbkbindingutils-h-8f42af841ba6-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: d8ca06cbb8e5161553790b9c8032df85aee1b6a5
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-sbkbindingutils-h-8f42af841ba6-b0e6fc12ab18
+
+FileName: ./include/shiboken6/sbkcontainer.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-sbkcontainer-h-f682581db052-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: 72051f30f594a8c8c5c8d9edbe31d59086464388
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-sbkcontainer-h-f682581db052-b0e6fc12ab18
+
+FileName: ./include/shiboken6/sbkconverter.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-sbkconverter-h-2d60d56141b8-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: 520e4159e16c0ee5909e6647ecb76165ca811534
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-sbkconverter-h-2d60d56141b8-b0e6fc12ab18
+
+FileName: ./include/shiboken6/sbkcpptonumpy.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-sbkcpptonumpy-h-696e81570389-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: 0703c715fb70280bc8e82bb70fc1c67fd9032bb4
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-sbkcpptonumpy-h-696e81570389-b0e6fc12ab18
+
+FileName: ./include/shiboken6/sbkdestructorentry.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-sbkdestructorentry-h-65c198c0d157-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: 589b66f2766af597842109ccace3fef3ee2bff35
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-sbkdestructorentry-h-65c198c0d157-b0e6fc12ab18
+
+FileName: ./include/shiboken6/sbkenum.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-sbkenum-h-e5639d20cf40-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: 959243af5b846b6c731cc212b645199574dc4cc8
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-sbkenum-h-e5639d20cf40-b0e6fc12ab18
+
+FileName: ./include/shiboken6/sbkenum_p.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-sbkenum-p-h-3a7837d23208-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: a98b3aa931f609e1c3e3aac082e935b551952ef9
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-sbkenum-p-h-3a7837d23208-b0e6fc12ab18
+
+FileName: ./include/shiboken6/sbkerrors.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-sbkerrors-h-b400f466e78f-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: 687aaecb202e926d67c9df9f3b9769e2a716429c
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-sbkerrors-h-b400f466e78f-b0e6fc12ab18
+
+FileName: ./include/shiboken6/sbkfeature_base.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-sbkfeature-base-h-0384d36a9a31-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: b41a4a01ea803b95e8f86cd8499e0a1ae435587f
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-sbkfeature-base-h-0384d36a9a31-b0e6fc12ab18
+
+FileName: ./include/shiboken6/sbkmodule.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-sbkmodule-h-652750744b77-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: 3c682de2ca472278d4f3e8bbadedcd3d4a4c110f
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-sbkmodule-h-652750744b77-b0e6fc12ab18
+
+FileName: ./include/shiboken6/sbkmodule_p.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-sbkmodule-p-h-83cc1f4b82f5-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: d39deba5c3ccac9960e46df5b562dce4f914f14d
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-sbkmodule-p-h-83cc1f4b82f5-b0e6fc12ab18
+
+FileName: ./include/shiboken6/sbknumpycheck.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-sbknumpycheck-h-951998b3df89-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: 7491197f958b9335ceebdc9b0ce9ca25be35486a
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-sbknumpycheck-h-951998b3df89-b0e6fc12ab18
+
+FileName: ./include/shiboken6/sbknumpyview.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-sbknumpyview-h-dc2ec4bf099a-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: 4d52f51255dccc5d3a5cc465958738425e6e338c
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-sbknumpyview-h-dc2ec4bf099a-b0e6fc12ab18
+
+FileName: ./include/shiboken6/sbkstring.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-sbkstring-h-87dc9d15bf65-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: fd5ff60cf0f88cd98b49e54328cb615ef4365741
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-sbkstring-h-87dc9d15bf65-b0e6fc12ab18
+
+FileName: ./include/shiboken6/sbkcppstring.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-sbkcppstring-h-139386b5e802-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: bcfe08a93adee5b62d6c0deb1a81e9fe33de9766
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-sbkcppstring-h-139386b5e802-b0e6fc12ab18
+
+FileName: ./include/shiboken6/sbksmartpointer.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-sbksmartpointer-h-abc982a656a6-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: 59368f498740b7f5e7638a6db4d549144c195071
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-sbksmartpointer-h-abc982a656a6-b0e6fc12ab18
+
+FileName: ./include/shiboken6/sbkstaticstrings.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-sbkstaticstrings-h-57e626353b20-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: acf1381b4fadce75e870269c0d0d96f88d8f4a0f
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-sbkstaticstrings-h-57e626353b20-b0e6fc12ab18
+
+FileName: ./include/shiboken6/sbktypefactory.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-sbktypefactory-h-4425a48f18b2-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: 66d95b6943bffe4d523dbd7521f6670990f4c0c5
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-sbktypefactory-h-4425a48f18b2-b0e6fc12ab18
+
+FileName: ./include/shiboken6/shiboken.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-shiboken-h-a0d55b5841a3-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: 8bb96498a4c1e5f1b76f7f65040afe0879cfb92a
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-shiboken-h-a0d55b5841a3-b0e6fc12ab18
+
+FileName: ./include/shiboken6/shibokenmacros.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-shibokenmacros-h-419eac010d6e-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: 74568359a3c5f3bde0850912a392941457b14264
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-shibokenmacros-h-419eac010d6e-b0e6fc12ab18
+
+FileName: ./include/shiboken6/shibokenclasshelpermacros.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-shibokenclasshelpermacros-h-80d713870da2-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: c5b17843bcb0394b556b1c538e8c745011a0d925
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-shibokenclasshelpermacros-h-80d713870da2-b0e6fc12ab18
+
+FileName: ./include/shiboken6/threadstatesaver.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-threadstatesaver-h-ff3531d273fd-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: ca4fa0e7ed7126629abe93d6fdb98b6bef39839b
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-threadstatesaver-h-ff3531d273fd-b0e6fc12ab18
+
+FileName: ./include/shiboken6/shibokenbuffer.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-shibokenbuffer-h-82d74aba4961-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: c56facf6354c9ff847589bb0c5e0bd8281e1512e
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-shibokenbuffer-h-82d74aba4961-b0e6fc12ab18
+
+FileName: ./include/shiboken6/sbkpep.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-sbkpep-h-56cce6f6626c-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: 5a036aa3de4ee11b1dcf6b817fdd4302c93ebc4c
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-sbkpep-h-56cce6f6626c-b0e6fc12ab18
+
+FileName: ./include/shiboken6/sbkpepbuffer.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-sbkpepbuffer-h-17eba1d40817-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: 8a1f8051b025138709f531e3148f8ab12f11abda
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-sbkpepbuffer-h-17eba1d40817-b0e6fc12ab18
+
+FileName: ./include/shiboken6/sbkpython.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-sbkpython-h-a3ce468aa459-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: aeed887add9ab13f8c0ac981d707448efb8b3185
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-sbkpython-h-a3ce468aa459-b0e6fc12ab18
+
+FileName: ./include/shiboken6/sbkwindows.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-sbkwindows-h-0f10dfc7f4f4-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: 9d41f59bbbe65ca053b70a71320b8d83ac45db73
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-sbkwindows-h-0f10dfc7f4f4-b0e6fc12ab18
+
+FileName: ./include/shiboken6/pep384impl.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-pep384impl-h-548bc4db2ea5-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: f17dd59a99d9667bd9a042eff042e91619cb2e68
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-pep384impl-h-548bc4db2ea5-b0e6fc12ab18
+
+FileName: ./include/shiboken6/pep384impl_p.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-pep384impl-p-h-1036601ca71a-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: ad1fd31cd920c7ddd11ffcd578d2857322d90097
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-pep384impl-p-h-1036601ca71a-b0e6fc12ab18
+
+FileName: ./include/shiboken6/pep384ext.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-pep384ext-h-5b1ea6988f98-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: bb3a7d86f0dc2d1cba4e06458162966d32c10307
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-pep384ext-h-5b1ea6988f98-b0e6fc12ab18
+
+FileName: ./include/shiboken6/voidptr.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-voidptr-h-20b8305ff15a-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: 2e489061eb2a66f21ebe667472b4eec401dd5387
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-voidptr-h-20b8305ff15a-b0e6fc12ab18
+
+FileName: ./include/shiboken6/bufferprocs_py37.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-bufferprocs-py37-h-47a5fb5a61ac-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: a71317eccfeb69d3f173165035dda39cb28de43d
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-bufferprocs-py37-h-47a5fb5a61ac-b0e6fc12ab18
+
+FileName: ./include/shiboken6/sbkversion.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-sbkversion-h-464c05a9eb27-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: adab42f70534626ce2f7881d54e78de3708765aa
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-sbkversion-h-464c05a9eb27-b0e6fc12ab18
+
+FileName: ./include/shiboken6/signature.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-signature-h-c2dfa7bb3997-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: a8399595e9c54aef5b3efcc6b813e6c8e9abeb13
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-signature-h-c2dfa7bb3997-b0e6fc12ab18
+
+FileName: ./include/shiboken6/signature_p.h
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-signature-p-h-cc68d3db504a-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: faba8788305fbaeae82537a5abcff98e40d5ad3c
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-signature-p-h-cc68d3db504a-b0e6fc12ab18
+
+FileName: ./shiboken6/libshiboken6.abi3.so.6.12
+SPDXID: SPDXRef-PackagedFile-library-libshiboken-TARGET-FILE-NAME-libshiboken-0724a303dd58-b0e6fc12ab18
+FileType: BINARY
+FileChecksum: SHA1: 78df7636939f95e2c40c18688a89f8aed5091b88
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-libshiboken-TARGET-FILE-NAME-libshiboken-0724a303dd58-b0e6fc12ab18
+
+PackageName: NumPy
+SPDXID: SPDXRef-Package-shiboken6-system-3rdparty-NumPy-b0e6fc12ab18
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 2.4.6
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:pypi/numpy@2.4.6
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: LIBRARY
+PackageComment: <text>
+Only the NumPy C API headers are used at build time. NumPy is optional at runtime.
+CMake target name: shiboken6SbomNumPy
+</text>
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:numpy:numpy:2.4.6:*:*:*:*:*:*:*
+FilesAnalyzed: false
+Relationship: SPDXRef-Package-shiboken6-system-3rdparty-NumPy-b0e6fc12ab18 BUILD_DEPENDENCY_OF SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18
+
+PackageName: shibokenmodule
+SPDXID: SPDXRef-Package-shiboken6-library-shibokenmodule-b0e6fc12ab18
+PackageDownloadLocation: git://code.qt.io/pyside/pyside-setup.git#shibokenmodule
+PackageVersion: 6.12.1
+PackageSupplier: Organization: QtGroup
+PackageLicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+PackageLicenseDeclared: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+ExternalRef: PACKAGE-MANAGER purl pkg:pypi/shiboken6?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=shibokenmodule#shibokenmodule
+ExternalRef: PACKAGE-MANAGER purl pkg:github/pyside/pyside-setup?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=shibokenmodule#shibokenmodule
+ExternalRef: PACKAGE-MANAGER purl pkg:git/code.qt.io/pyside/pyside-setup?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=shibokenmodule#shibokenmodule
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/qt_for_python/qt_for_python-shibokenmodule?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=shibokenmodule#shibokenmodule
+PackageCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+PrimaryPackagePurpose: LIBRARY
+PackageComment: <text>
+CMake target name: shibokenmodule
+</text>
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qt_for_python:6.12.1:*:*:*:*:*:*:*
+PackageVerificationCode: b2c28b8a287989f2f0075867f2ee3afc22d571d4
+FilesAnalyzed: true
+Relationship: SPDXRef-Package-shiboken6-b0e6fc12ab18 CONTAINS SPDXRef-Package-shiboken6-library-shibokenmodule-b0e6fc12ab18
+Relationship: SPDXRef-Package-shiboken6-library-shibokenmodule-b0e6fc12ab18 DEPENDS_ON SPDXRef-Package-shiboken6-library-libshiboken-b0e6fc12ab18
+Relationship: SPDXRef-Package-shiboken6-library-shibokenmodule-b0e6fc12ab18 DEPENDS_ON SPDXRef-Package-shiboken6-system-3rdparty-CPython-b0e6fc12ab18
+
+FileName: ./lib/python3.14/site-packages/shiboken6/Shiboken.abi3.so
+SPDXID: SPDXRef-PackagedFile-library-shibokenmodule-b0e6fc12ab18
+FileType: BINARY
+FileChecksum: SHA1: 41d82b911b97a05702c45cdbe5243091a18e1c09
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-shibokenmodule-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-shibokenmodule-b0e6fc12ab18
+Relationship: SPDXRef-PackagedFile-library-shibokenmodule-b0e6fc12ab18 GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/shiboken6/shibokenmodule/Shiboken/shiboken_module_wrapper.cpp
+
+FileName: ./lib/python3.14/site-packages/shiboken6/_config.py
+SPDXID: SPDXRef-PackagedFile-library-shibokenmodule-config-py-b7e620581cbd-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: 197efce760140ec9a3b55044120f18404e3a5d44
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-shibokenmodule-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-shibokenmodule-config-py-b7e620581cbd-b0e6fc12ab18
+
+FileName: ./lib/python3.14/site-packages/shiboken6/Shiboken.pyi
+SPDXID: SPDXRef-PackagedFile-library-shibokenmodule-Shiboken-pyi-8833875cd9de-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: 91c1a9786f735bc00ea278c4ae66e0d62e593dcb
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-shibokenmodule-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-shibokenmodule-Shiboken-pyi-8833875cd9de-b0e6fc12ab18
+
+FileName: ./lib/python3.14/site-packages/shiboken6/py.typed
+SPDXID: SPDXRef-PackagedFile-library-shibokenmodule-py-typed-7a77e1920f73-b0e6fc12ab18
+FileType: TEXT
+FileChecksum: SHA1: 1beafcb7f1a7490bb7088609a68013fe4ccaa62d
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-shibokenmodule-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-shibokenmodule-py-typed-7a77e1920f73-b0e6fc12ab18
+
+FileName: ./lib/python3.14/site-packages/shiboken6/__init__.py
+SPDXID: SPDXRef-PackagedFile-library-shibokenmodule-init-py-ab049c7f9b3b-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: 0bfd9de98be5a346f571a3ea75ac2d57809023af
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-shibokenmodule-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-shibokenmodule-init-py-ab049c7f9b3b-b0e6fc12ab18
+
+FileName: ./lib/python3.14/site-packages/shiboken6/_git_shiboken_module_version.py
+SPDXID: SPDXRef-PackagedFile-library-shibokenmodule-git-shiboken-module-version-py-ba28e6b0ab45-b0e6fc12ab18
+FileType: SOURCE
+FileChecksum: SHA1: 26b10ef50cd0ec96ec6063841c9794d415e9d579
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-library-shibokenmodule-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-library-shibokenmodule-git-shiboken-module-version-py-ba28e6b0ab45-b0e6fc12ab18
+
+PackageName: Shiboken6PackageConfigFiles
+SPDXID: SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-b0e6fc12ab18
+PackageDownloadLocation: git://code.qt.io/pyside/pyside-setup.git
+PackageVersion: 6.12.1
+PackageSupplier: Organization: QtGroup
+PackageLicenseConcluded: BSD-3-Clause
+PackageLicenseDeclared: BSD-3-Clause
+ExternalRef: PACKAGE-MANAGER purl pkg:pypi/shiboken6?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=Shiboken6PackageConfigFiles
+ExternalRef: PACKAGE-MANAGER purl pkg:github/pyside/pyside-setup?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=Shiboken6PackageConfigFiles
+ExternalRef: PACKAGE-MANAGER purl pkg:git/code.qt.io/pyside/pyside-setup?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=Shiboken6PackageConfigFiles
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/qt_for_python/qt_for_python-Shiboken6PackageConfigFiles?vcs_url=https://code.qt.io/pyside/pyside-setup.git&library_name=Shiboken6PackageConfigFiles
+PackageCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: Shiboken6PackageConfigFiles
+</text>
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qt_for_python:6.12.1:*:*:*:*:*:*:*
+PackageVerificationCode: 0772ce185a757d8953c82a3e97560fcfacab87eb
+FilesAnalyzed: true
+Relationship: SPDXRef-Package-shiboken6-b0e6fc12ab18 CONTAINS SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-b0e6fc12ab18
+
+FileName: ./lib/cmake/Shiboken6/Shiboken6Config.cmake
+SPDXID: SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6Config-cmake-b26d9f0f11d8-b0e6fc12ab18
+FileType: TEXT
+FileChecksum: SHA1: 19bbf1faae294e4ab2be82b893a6873f57db4540
+LicenseConcluded: BSD-3-Clause
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6Config-cmake-b26d9f0f11d8-b0e6fc12ab18
+
+FileName: ./lib/cmake/Shiboken6/Shiboken6Config.abi3.cmake
+SPDXID: SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6Config-abi3-cmake-64d9ed894487-b0e6fc12ab18
+FileType: TEXT
+FileChecksum: SHA1: fca5e7d58d51ae6043f78c8390bc1f63c266ab62
+LicenseConcluded: BSD-3-Clause
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6Config-abi3-cmake-64d9ed894487-b0e6fc12ab18
+
+FileName: ./lib/cmake/Shiboken6/Shiboken6ConfigVersion.cmake
+SPDXID: SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6ConfigVersion-cmake-b39d4f8b44e1-b0e6fc12ab18
+FileType: TEXT
+FileChecksum: SHA1: 70b75077c311f81fb50b2086d16c40b5d6e0e982
+LicenseConcluded: BSD-3-Clause
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6ConfigVersion-cmake-b39d4f8b44e1-b0e6fc12ab18
+
+FileName: ./lib/cmake/Shiboken6/ShibokenHelpers.cmake
+SPDXID: SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-ShibokenHelpers-cmake-ba486d0bfd89-b0e6fc12ab18
+FileType: TEXT
+FileChecksum: SHA1: b65c55088c247226e9221edef119744ecd1a4235
+LicenseConcluded: BSD-3-Clause
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-ShibokenHelpers-cmake-ba486d0bfd89-b0e6fc12ab18
+
+FileName: ./lib/pkgconfig/shiboken6.pc
+SPDXID: SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-shiboken6-pc-afff7aac1d80-b0e6fc12ab18
+FileType: TEXT
+FileChecksum: SHA1: 803ea28eb872588e371261ed580438cb8b1db9f0
+LicenseConcluded: BSD-3-Clause
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-shiboken6-pc-afff7aac1d80-b0e6fc12ab18
+
+FileName: ./lib/cmake/Shiboken6/Shiboken6Targets.cmake
+SPDXID: SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6Targets-cmake-b3e127cd4de2-b0e6fc12ab18
+FileType: TEXT
+FileChecksum: SHA1: e8957a0d1193cdfee36b53b125491353055a9a9c
+LicenseConcluded: BSD-3-Clause
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6Targets-cmake-b3e127cd4de2-b0e6fc12ab18
+
+FileName: ./lib/cmake/Shiboken6/Shiboken6Targets-release.cmake
+SPDXID: SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6Targets-IF-BOOL-CONFIG-LOWER-CASE-CONFIG-noconfig-cmake-a7a53f0bcb4c-b0e6fc12ab18
+FileType: TEXT
+FileChecksum: SHA1: 8fab73e27f3ecc8639f3a765d4620788c60139f9
+LicenseConcluded: BSD-3-Clause
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6Targets-IF-BOOL-CONFIG-LOWER-CASE-CONFIG-noconfig-cmake-a7a53f0bcb4c-b0e6fc12ab18
+
+FileName: ./lib/wheels/cmake/Shiboken6/Shiboken6Targets.cmake
+SPDXID: SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6Targets-cmake-f875c2176b08-b0e6fc12ab18
+FileType: TEXT
+FileChecksum: SHA1: b265b9b872e22f6db8b2b7eb284f71f17cf203e2
+LicenseConcluded: BSD-3-Clause
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6Targets-cmake-f875c2176b08-b0e6fc12ab18
+
+FileName: ./lib/wheels/cmake/Shiboken6/Shiboken6Targets-release.cmake
+SPDXID: SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6Targets-IF-BOOL-CONFIG-LOWER-CASE-CONFIG-noconfig-cmake-e6b95dc89e1a-b0e6fc12ab18
+FileType: TEXT
+FileChecksum: SHA1: 0d86d099a348cfee5a6c5205c2460b5b161794f1
+LicenseConcluded: BSD-3-Clause
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-shiboken6-Shiboken6PackageConfigFiles-b0e6fc12ab18 CONTAINS SPDXRef-PackagedFile-Shiboken6PackageConfigFiles-Shiboken6Targets-IF-BOOL-CONFIG-LOWER-CASE-CONFIG-noconfig-cmake-e6b95dc89e1a-b0e6fc12ab18
+
+PackageName: CMake
+SPDXID: SPDXRef-Package-shiboken6-system-build-tool-CMake-b0e6fc12ab18
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 4.3.2
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: shiboken6SbomBuildToolCMake
+</text>
+FilesAnalyzed: false
+
+
+PackageName: CMake generator Ninja
+SPDXID: SPDXRef-Package-shiboken6-system-build-tool-CMake-generator-Ninja-b0e6fc12ab18
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 1.12.1
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: shiboken6SbomBuildToolCMakeGenerator
+</text>
+FilesAnalyzed: false
+
+
+PackageName: Compiler GNU
+SPDXID: SPDXRef-Package-shiboken6-system-build-tool-Compiler-GNU-b0e6fc12ab18
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 11.5.0
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PackageSummary: <text>The compiler as identified by CMake, running on 'Linux' (x86_64)</text>
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: shiboken6SbomBuildToolCompiler
+</text>
+FilesAnalyzed: false
+
+
+PackageName: Linker GNU
+SPDXID: SPDXRef-Package-shiboken6-system-build-tool-Linker-GNU-b0e6fc12ab18
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 2.35.2
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: shiboken6SbomBuildToolLinker
+</text>
+FilesAnalyzed: false
+
+
+PackageName: CPython interpreter
+SPDXID: SPDXRef-Package-shiboken6-system-build-tool-CPython-interpreter-b0e6fc12ab18
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 3.14.3
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: PSF-2.0
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: shiboken6SbomBuildToolPython
+</text>
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:python:python:3.14.3:*:*:*:*:*:*:*
+FilesAnalyzed: false
+Relationship: SPDXRef-Package-shiboken6-system-build-tool-CPython-interpreter-b0e6fc12ab18 BUILD_DEPENDENCY_OF SPDXRef-Package-shiboken6-b0e6fc12ab18
+RelationshipComment: <text>SPDXRef-Package-shiboken6-b0e6fc12ab18 is built using Python interpreter: 'CPython' Python version: '3.14.3'</text>
+
+LicenseID: LicenseRef-Qt-Commercial
+ExtractedText: <text>Licensees holding valid commercial Qt licenses may use this software in
+accordance with the the terms contained in a written agreement between
+you and The Qt Company. Alternatively, the terms and conditions that were
+accepted by the licensee when buying and/or downloading the
+software do apply.
+
+For the latest licensing terms and conditions, see https://www.qt.io/terms-conditions.
+For further information use the contact form at https://www.qt.io/contact-us.
+</text>

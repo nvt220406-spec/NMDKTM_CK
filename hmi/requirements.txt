@@ -1,0 +1,6 @@
+# PySide6-Essentials + PySide6-Addons (QtSerialPort is in Addons) instead of the
+# "PySide6" meta package, which also downloads QtWebEngine (~120 MB, not needed).
+PySide6-Essentials>=6.5
+PySide6-Addons>=6.5
+pyqtgraph>=0.13.3
+numpy>=1.24

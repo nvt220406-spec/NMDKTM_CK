@@ -1,0 +1,222 @@
+{
+  "components": [
+    {
+      "bom-ref": "SPDXRef-Package-pyside6-tools-addons-system-build-tool-CMake-72a1fd21b922",
+      "name": "CMake",
+      "properties": [
+        {
+          "name": "qt:sbom:entity_type",
+          "value": "SYSTEM_BUILD_TOOL"
+        }
+      ],
+      "type": "library",
+      "version": "4.3.2"
+    },
+    {
+      "bom-ref": "SPDXRef-Package-pyside6-tools-addons-system-build-tool-CMake-generator-Ninja-72a1fd21b922",
+      "name": "CMake generator Ninja",
+      "properties": [
+        {
+          "name": "qt:sbom:entity_type",
+          "value": "SYSTEM_BUILD_TOOL"
+        }
+      ],
+      "type": "library",
+      "version": "1.12.1"
+    },
+    {
+      "bom-ref": "SPDXRef-Package-pyside6-tools-addons-system-build-tool-CPython-interpreter-72a1fd21b922",
+      "licenses": [
+        {
+          "acknowledgement": "declared",
+          "expression": "PSF-2.0"
+        }
+      ],
+      "name": "CPython interpreter",
+      "properties": [
+        {
+          "name": "qt:sbom:entity_type",
+          "value": "SYSTEM_BUILD_TOOL"
+        }
+      ],
+      "type": "library"
+    },
+    {
+      "bom-ref": "SPDXRef-Package-pyside6-tools-addons-system-build-tool-Compiler-GNU-72a1fd21b922",
+      "name": "Compiler GNU",
+      "properties": [
+        {
+          "name": "qt:sbom:entity_type",
+          "value": "SYSTEM_BUILD_TOOL"
+        }
+      ],
+      "type": "library",
+      "version": "11.5.0"
+    },
+    {
+      "bom-ref": "SPDXRef-Package-pyside6-tools-addons-system-build-tool-Linker-GNU-72a1fd21b922",
+      "name": "Linker GNU",
+      "properties": [
+        {
+          "name": "qt:sbom:entity_type",
+          "value": "SYSTEM_BUILD_TOOL"
+        }
+      ],
+      "type": "library",
+      "version": "2.35.2"
+    },
+    {
+      "bom-ref": "SPDXRef-Package-pyside6-tools-addons-PySideToolsQtAddonsTools-72a1fd21b922",
+      "copyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+      "licenses": [
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "id": "GPL-3.0-only"
+          }
+        },
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "id": "Qt-GPL-exception-1.0"
+          }
+        },
+        {
+          "license": {
+            "acknowledgement": "concluded",
+            "name": "LicenseRef-Qt-Commercial",
+            "text": {
+              "content": "Licensees holding valid commercial Qt licenses may use this software in\naccordance with the the terms contained in a written agreement between\nyou and The Qt Company. Alternatively, the terms and conditions that were\naccepted by the licensee when buying and/or downloading the\nsoftware do apply.\n\nFor the latest licensing terms and conditions, see https://www.qt.io/terms-conditions.\nFor further information use the contact form at https://www.qt.io/contact-us.\n\n",
+              "contentType": "text/plain"
+            }
+          }
+        }
+      ],
+      "name": "PySideToolsQtAddonsTools",
+      "properties": [
+        {
+          "name": "qt:sbom:entity_type",
+          "value": "CUSTOM_NO_INFIX"
+        }
+      ],
+      "supplier": {
+        "name": "QtGroup",
+        "url": [
+          "https://qt.io"
+        ]
+      },
+      "type": "library"
+    }
+  ],
+  "dependencies": [
+    {
+      "dependsOn": [
+        "SPDXRef-Package-pyside6-tools-addons-PySideToolsQtAddonsTools-72a1fd21b922",
+        "SPDXRef-Package-pyside6-tools-addons-system-build-tool-CMake-72a1fd21b922",
+        "SPDXRef-Package-pyside6-tools-addons-system-build-tool-CMake-generator-Ninja-72a1fd21b922",
+        "SPDXRef-Package-pyside6-tools-addons-system-build-tool-CPython-interpreter-72a1fd21b922",
+        "SPDXRef-Package-pyside6-tools-addons-system-build-tool-Compiler-GNU-72a1fd21b922",
+        "SPDXRef-Package-pyside6-tools-addons-system-build-tool-Linker-GNU-72a1fd21b922"
+      ],
+      "ref": "SPDXRef-Package-pyside6-tools-addons-72a1fd21b922"
+    },
+    {
+      "ref": "SPDXRef-Package-pyside6-tools-addons-PySideToolsQtAddonsTools-72a1fd21b922"
+    },
+    {
+      "dependsOn": [
+        "SPDXRef-Package-pyside6-tools-addons-72a1fd21b922"
+      ],
+      "ref": "SPDXRef-Package-pyside6-tools-addons-system-build-tool-CMake-72a1fd21b922"
+    },
+    {
+      "dependsOn": [
+        "SPDXRef-Package-pyside6-tools-addons-72a1fd21b922"
+      ],
+      "ref": "SPDXRef-Package-pyside6-tools-addons-system-build-tool-CMake-generator-Ninja-72a1fd21b922"
+    },
+    {
+      "dependsOn": [
+        "SPDXRef-Package-pyside6-tools-addons-72a1fd21b922"
+      ],
+      "ref": "SPDXRef-Package-pyside6-tools-addons-system-build-tool-CPython-interpreter-72a1fd21b922"
+    },
+    {
+      "dependsOn": [
+        "SPDXRef-Package-pyside6-tools-addons-72a1fd21b922"
+      ],
+      "ref": "SPDXRef-Package-pyside6-tools-addons-system-build-tool-Compiler-GNU-72a1fd21b922"
+    },
+    {
+      "dependsOn": [
+        "SPDXRef-Package-pyside6-tools-addons-72a1fd21b922"
+      ],
+      "ref": "SPDXRef-Package-pyside6-tools-addons-system-build-tool-Linker-GNU-72a1fd21b922"
+    }
+  ],
+  "metadata": {
+    "authors": [
+      {
+        "name": "QtGroup"
+      }
+    ],
+    "component": {
+      "bom-ref": "SPDXRef-Package-pyside6-tools-addons-72a1fd21b922",
+      "description": "Built by CMake 4.3.2 with Release configuration for Linux (x86_64)\n",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "git://code.qt.io/pyside/pyside-setup.git"
+        }
+      ],
+      "manufacturer": {
+        "name": "QtGroup",
+        "url": [
+          "https://qt.io"
+        ]
+      },
+      "name": "pyside6-tools-addons",
+      "supplier": {
+        "name": "QtGroup",
+        "url": [
+          "https://qt.io"
+        ]
+      },
+      "type": "framework",
+      "version": "6.12.1"
+    },
+    "lifecycles": [
+      {
+        "phase": "build"
+      }
+    ],
+    "manufacturer": {
+      "name": "QtGroup",
+      "url": [
+        "https://qt.io"
+      ]
+    },
+    "supplier": {
+      "name": "QtGroup",
+      "url": [
+        "https://qt.io"
+      ]
+    },
+    "timestamp": "2026-11-27T09:18:02+00:00",
+    "tools": {
+      "components": [
+        {
+          "description": "Build system tool used to build the project.",
+          "name": "cmake",
+          "type": "application",
+          "version": "4.3.2"
+        }
+      ]
+    }
+  },
+  "serialNumber": "urn:uuid:709491b9-76e3-5388-85bb-0cdad59c001d",
+  "version": 1,
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6"
+}
